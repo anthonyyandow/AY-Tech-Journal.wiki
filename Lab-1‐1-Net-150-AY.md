@@ -1,0 +1,3 @@
+In this lab, I tested different commands in command prompt, and saw how they communicated, and pinged other servers, and I found the IPv4 addresses for my PC, and other websites, along with their DNS servers.
+I found two more useful commands; nslookup - finds and gives info on IP and server addresses on different websites. I also found tracert - hops between PC and website, gives websites IP address.
+I ran into a problem where I was struggling to find the name of the router when I run tracert, but I resolved it with some quick research.
