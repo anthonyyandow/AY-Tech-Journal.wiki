@@ -1,0 +1,1 @@
+In this lab I learned how to find arp pings and replies from my PC, in linux you can dump your arp cache with arp -d. I struggled briefly with discerning and finding the replies from my neighbor PCs, but I was able to resolve it with brute force methods.
