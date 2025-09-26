@@ -1,0 +1,1 @@
+In this lab I learned how to obtain Mac addresses through the command prompt of computers and the command prompt of a switch. I ran into no issues during this lab, it was simple, and easy to understand.
